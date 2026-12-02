@@ -1,0 +1,12 @@
+Browser: chromium, Version: 151.0.7922.34, OS: linux
+Dragging 'signature' from (1031.5625, 213.296875) to (600, 200)
+Dragged and dropped widget 'signature' to (600, 200).
+Save button clicked successfully!
+Dragging 'checkbox' from (1187.3203125, 488.296875) to (600, 500)
+Dragged and dropped widget 'checkbox' to (600, 500).
+Save button in signer modal clicked.
+Close button in signer modal clicked.
+"Copy widget to" is visible. Stopping the loop.
+Save button in signer modal clicked.
+Font Size: 16px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.

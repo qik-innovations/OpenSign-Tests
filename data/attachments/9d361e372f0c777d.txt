@@ -1,0 +1,33 @@
+Browser: chromium, Version: 151.0.7922.34, OS: linux
+Dragging 'signature' from (1031.5625, 213.296875) to (600, 200)
+Dragged and dropped widget 'signature' to (600, 200).
+Save button clicked successfully!
+Dragging 'name' from (1031.5625, 323.296875) to (600, 300)
+Dragged and dropped widget 'name' to (600, 300).
+Save button in signer modal clicked.
+"Copy widget to" is visible. Stopping the loop.
+Save button in signer modal clicked.
+Font Size: 17.9706px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.
+Dragging 'job title' from (1187.3203125, 323.296875) to (600, 400)
+Dragged and dropped widget 'job title' to (600, 400).
+Save button in signer modal clicked.
+Font Size: 17.9706px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.
+Dragging 'company' from (1031.5625, 378.296875) to (600, 500)
+Dragged and dropped widget 'company' to (600, 500).
+Save button in signer modal clicked.
+Font Size: 17.9706px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.
+Dragging 'text' from (1187.3203125, 433.296875) to (600, 600)
+Dragged and dropped widget 'text' to (600, 600).
+Filled 'text' widget with value '20 wood street sanfransisco'.
+Save button in signer modal clicked.
+Font Size: 17.9706px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.
+Dragging 'email' from (1187.3203125, 378.296875) to (600, 700)
+Dragged and dropped widget 'email' to (600, 700).
+Save button in signer modal clicked.
+Font Size: 17.9706px, Color: rgb(0, 0, 255)
+Test Passed: Font size and color are correct.
+Finish button on placeholder clicked.

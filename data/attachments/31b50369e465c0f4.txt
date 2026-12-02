@@ -1,0 +1,2 @@
+Browser: chromium, Version: 151.0.7922.34, OS: linux
+FreeplanUsername exists: kelvinsjohnson24+0.15374908412444144@gmail.com

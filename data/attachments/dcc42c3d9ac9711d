@@ -1,0 +1,460 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: MainAppPages/SignYourSelf.spec.js >> Sign yourself >> Verify that widgets settings for Name, Job Title, Company, Text, and Email function correctly in Sign Yourself.
+- Location: tests/MainAppPages/SignYourSelf.spec.js:975:1
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.evaluate: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for locator('//textarea[text()=\'Quality analystAA\']')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Open navigation" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: 
+        - button [ref=e12] [cursor=pointer]:
+          - img "logo" [ref=e13]
+      - generic [ref=e14]:
+        - button "Billing" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: TEAM
+        - button "Open app drawer" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+        - button "Profile" [ref=e21] [cursor=pointer]:
+          - img "img" [ref=e22]
+        - button "Open profile menu" [ref=e23] [cursor=pointer]: Pravin Testing account
+        - generic [ref=e24]:
+          - button "Open profile menu" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: 
+          - text:        
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - generic [ref=e29]:
+        - button "Profile" [ref=e30] [cursor=pointer]:
+          - img "Profile" [ref=e31]
+        - generic:
+          - button "Pravin Testing account" [ref=e32] [cursor=pointer]
+          - button "OpenSign pvt ltd" [ref=e33] [cursor=pointer]
+      - menubar "OpenSign Sidebar Navigation" [ref=e34]:
+        - list [ref=e35]:
+          - menuitem "Dashboard" [ref=e36]:
+            - generic [ref=e37]: 
+          - menuitem "Sign yourself" [ref=e40]:
+            - generic [ref=e41]: 
+          - menuitem "Request signatures" [ref=e44]:
+            - generic [ref=e45]: 
+          - button " Templates" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 
+            - generic [ref=e51]:
+              - generic [ref=e52]: Templates
+              - generic [ref=e53]: 
+          - menuitem "OpenSign™ Drive" [ref=e54]:
+            - generic [ref=e55]: 
+          - button " Documents" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 
+            - generic [ref=e61]:
+              - generic [ref=e62]: Documents
+              - generic [ref=e63]: 
+          - menuitem "Contactbook" [ref=e64]:
+            - generic [ref=e65]: 
+          - button " Settings" [ref=e68] [cursor=pointer]:
+            - generic [ref=e69]: 
+            - generic [ref=e71]:
+              - generic [ref=e72]: Settings
+              - generic [ref=e73]: 
+      - generic:
+        - link "OpenSign's Github" [ref=e74]:
+          - /url: https://github.com/opensignlabs/opensign
+          - generic [ref=e75]: 
+        - link "OpenSign's LinkedIn" [ref=e77]:
+          - /url: https://www.linkedin.com/company/opensign%E2%84%A2/
+          - generic [ref=e78]: 
+        - link "OpenSign's Twitter" [ref=e80]:
+          - /url: https://www.twitter.com/opensignlabs
+          - generic [ref=e81]: 
+        - link "OpenSign's Discord" [ref=e83]:
+          - /url: https://discord.com/invite/xe9TDuyAyj
+          - generic [ref=e84]: 
+    - main [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Pages
+            - button "+ Add pages" [ref=e98] [cursor=pointer]:
+              - generic [ref=e99]: +
+              - generic [ref=e100]: Add pages
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - button "Add pages" [ref=e103] [cursor=pointer]:
+                - generic [ref=e104]: +
+              - button "Delete page" [ref=e105] [cursor=pointer]:
+                - generic [ref=e106]: 
+              - button "Reorder pages" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: 
+              - button "Zoom in" [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: 
+              - button "Rotate right" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]: 
+              - button "Rotate left" [ref=e113] [cursor=pointer]:
+                - generic [ref=e114]: 
+              - button "Zoom out" [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: 
+            - generic [ref=e117]:
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - generic [ref=e121]:
+                    - button [disabled]:
+                      - generic: 
+                    - generic [ref=e122]: 1 of 1
+                    - button [disabled]:
+                      - generic: 
+                  - text:  
+                - generic [ref=e123]:
+                  - button "Back" [ref=e124] [cursor=pointer]
+                  - button "Finish" [ref=e125] [cursor=pointer]
+              - generic [ref=e130]:
+                - img "signature" [ref=e133]
+                - generic [ref=e135]:
+                  - textbox "Pravin Testing account"
+                - generic [ref=e139]:
+                  - generic [ref=e140] [cursor=pointer]: 
+                  - generic [ref=e141] [cursor=pointer]: 
+                  - generic [ref=e142] [cursor=pointer]: 
+                  - textbox "Quality analystAA": "*****************"
+          - generic [ref=e148]:
+            - generic [ref=e150]:
+              - text: Widgets
+              - superscript [ref=e151]:
+                - generic [ref=e152] [cursor=pointer]: "?"
+            - list "Add widgets" [ref=e153]:
+              - button "signature" [ref=e155]:
+                - generic "signature" [ref=e156] [cursor=pointer]:
+                  - generic [ref=e157]:
+                    - generic [ref=e158]:
+                      - generic [ref=e159]: 
+                      - generic [ref=e160]: signature
+                    - generic [ref=e161]: 
+              - button "stamp" [ref=e164]:
+                - generic "stamp" [ref=e165] [cursor=pointer]:
+                  - generic [ref=e166]:
+                    - generic [ref=e167]:
+                      - generic [ref=e168]: 
+                      - generic [ref=e169]: stamp
+                    - generic [ref=e170]: 
+              - button "initials" [ref=e173]:
+                - generic "initials" [ref=e174] [cursor=pointer]:
+                  - generic [ref=e175]:
+                    - generic [ref=e176]:
+                      - generic [ref=e177]: 
+                      - generic [ref=e178]: initials
+                    - generic [ref=e179]: 
+              - button "number" [ref=e182]:
+                - generic "number" [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]:
+                    - generic [ref=e185]:
+                      - generic [ref=e186]: 
+                      - generic [ref=e187]: number
+                    - generic [ref=e188]: "#"
+              - button "name" [ref=e191]:
+                - generic "name" [ref=e192] [cursor=pointer]:
+                  - generic [ref=e193]:
+                    - generic [ref=e194]:
+                      - generic [ref=e195]: 
+                      - generic [ref=e196]: name
+                    - generic [ref=e197]: 
+              - button "job title" [active] [ref=e200]:
+                - generic "job title" [ref=e201] [cursor=pointer]:
+                  - generic [ref=e202]:
+                    - generic [ref=e203]:
+                      - generic [ref=e204]: 
+                      - generic [ref=e205]: job title
+                    - generic [ref=e206]: 
+              - button "company" [ref=e209]:
+                - generic "company" [ref=e210] [cursor=pointer]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]:
+                      - generic [ref=e213]: 
+                      - generic [ref=e214]: company
+                    - generic [ref=e215]: 
+              - button "email" [ref=e218]:
+                - generic "email" [ref=e219] [cursor=pointer]:
+                  - generic [ref=e220]:
+                    - generic [ref=e221]:
+                      - generic [ref=e222]: 
+                      - generic [ref=e223]: email
+                    - generic [ref=e224]: 
+              - button "date" [ref=e227]:
+                - generic "date" [ref=e228] [cursor=pointer]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: 
+                      - generic [ref=e232]: date
+                    - generic [ref=e233]: 
+              - button "text" [ref=e236]:
+                - generic "text" [ref=e237] [cursor=pointer]:
+                  - generic [ref=e238]:
+                    - generic [ref=e239]:
+                      - generic [ref=e240]: 
+                      - generic [ref=e241]: text
+                    - generic [ref=e242]: 
+              - button "cells" [ref=e245]:
+                - generic "cells" [ref=e246] [cursor=pointer]:
+                  - generic [ref=e247]:
+                    - generic [ref=e248]:
+                      - generic [ref=e249]: 
+                      - generic [ref=e250]: cells
+                    - generic [ref=e251]: 
+              - button "checkbox" [ref=e254]:
+                - generic "checkbox" [ref=e255] [cursor=pointer]:
+                  - generic [ref=e256]:
+                    - generic [ref=e257]:
+                      - generic [ref=e258]: 
+                      - generic [ref=e259]: checkbox
+                    - generic [ref=e260]: 
+              - button "image" [ref=e263]:
+                - generic "image" [ref=e264] [cursor=pointer]:
+                  - generic [ref=e265]:
+                    - generic [ref=e266]:
+                      - generic [ref=e267]: 
+                      - generic [ref=e268]: image
+                    - generic [ref=e269]: 
+              - button "QES" [ref=e272]:
+                - generic "QES" [ref=e273] [cursor=pointer]:
+                  - generic [ref=e274]:
+                    - generic [ref=e275]:
+                      - generic [ref=e276]: 
+                      - generic [ref=e277]: QES
+                    - generic [ref=e278]: 
+        - generic [ref=e280]:
+          - complementary [ref=e282]:
+            - paragraph [ref=e283]:
+              - text: All rights reserved © 2026
+              - 'link "OpenSign™ ( version: v3.3.0)" [ref=e284] [cursor=pointer]':
+                - /url: https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.0
+          - text: 
+```
+
+# Test source
+
+```ts
+  928  | await expect(initials).toHaveCount(3);
+  929  | await commonSteps.clickFinishButtonOnPlaceholder();
+  930  | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  931  | });
+  932  | test('Verify that initials widgets Copy widget next to current widget function correctly in Sign Yourself.', async ({ page }) => {
+  933  |   const commonSteps = new CommonSteps(page);
+  934  |   // Step 1: Navigate to Base URL and log in
+  935  |   await commonSteps.navigateToBaseUrl();
+  936  |   await commonSteps.login();
+  937  | //const title = await page.title()
+  938  |   //Expects page to have a heading with the name of dashboard.
+  939  | //expect(title).toBe('Dashboard - OpenSign™');
+  940  | 
+  941  | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  942  |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  943  |   await page.locator('input[name="Note"]').click();
+  944  |   const fileChooserPromise = page.waitForEvent('filechooser');
+  945  | await page.locator('input[type="file"]').click();
+  946  | const fileChooser = await fileChooserPromise;
+  947  | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  948  | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  949  | await page.getByRole('button', { name: 'Next' }).click();
+  950  | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  951  | await commonSteps.dragAndDrop('initials', 600, 300);
+  952  | await commonSteps.ClickSavebuttonSignerModal();
+  953  | while (true) {
+  954  |   await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="initials"]').click();
+  955  |       await commonSteps.clickCloseButtonInSignerModal();
+  956  |   await page.locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]').click();
+  957  |   
+  958  |   const isVisible = await page.locator('//h3[text()="Copy widget to"]').isVisible();
+  959  |   
+  960  |   if (isVisible) {
+  961  |       console.log('"Copy widget to" is visible. Stopping the loop.');
+  962  |       break; // Exit loop once the element is visible
+  963  |   }
+  964  | 
+  965  |   await page.waitForTimeout(500); // Small delay to prevent rapid clicking
+  966  | }
+  967  | await page.getByText('Next to current widget').click();
+  968  | await page.getByRole('button', { name: 'Apply' }).click();
+  969  |   const elements = await page.getByRole('img', { name: 'initials' }).all();
+  970  | // Verify that exactly two elements are present
+  971  | expect(elements.length).toBe(2);
+  972  | await commonSteps.clickFinishButtonOnPlaceholder();
+  973  | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  974  | });
+  975  | test('Verify that widgets settings for Name, Job Title, Company, Text, and Email function correctly in Sign Yourself.', async ({ page }) => {
+  976  |   const commonSteps = new CommonSteps(page);
+  977  |   // Step 1: Navigate to Base URL and log in
+  978  |   await commonSteps.navigateToBaseUrl();
+  979  |   await commonSteps.login();
+  980  | //const title = await page.title()
+  981  |   //Expects page to have a heading with the name of dashboard.
+  982  | //expect(title).toBe('Dashboard - OpenSign™');
+  983  | 
+  984  | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  985  |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  986  |   await page.locator('input[name="Note"]').click();
+  987  |   const fileChooserPromise = page.waitForEvent('filechooser');
+  988  | await page.locator('input[type="file"]').click();
+  989  | const fileChooser = await fileChooserPromise;
+  990  | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample-Joining-Letter.pdf'));
+  991  | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  992  | await page.getByRole('button', { name: 'Next' }).click();
+  993  | await page.waitForLoadState("networkidle");
+  994  | await page.waitForSelector('//div[@class=\'react-pdf__Document\']', { timeout: 90000 }); 
+  995  | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  996  | await commonSteps.dragAndDrop('name', 600, 300);
+  997  | await commonSteps.ClickSavebuttonSignerModal();
+  998  | while (true) {
+  999  |   await page.locator('//div[contains(@class, "signYourselfBlock")]//i[contains(@class, "fa-gear")]').dblclick();
+  1000 |   const isVisible = await page.locator('//h3[text()="Text field"]').isVisible();
+  1001 |   if (isVisible) {
+  1002 |       console.log('"Copy widget to" is visible. Stopping the loop.');
+  1003 |       break; // Exit loop once the element is visible
+  1004 |   }
+  1005 |   await page.waitForTimeout(500); // Small delay to prevent rapid clicking
+  1006 | }
+  1007 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[7px] w-[60%] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('18');
+  1008 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[33px] md:ml-4 w-[65%] md:w-[full] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('blue');
+  1009 | await commonSteps.ClickSavebuttonSignerModal();
+  1010 |   const fontSize = await page.locator("//textarea[text()='Pravin Testing account']")
+  1011 |   .evaluate(el => getComputedStyle(el).fontSize);
+  1012 | const color = await page.locator("//textarea[text()='Pravin Testing account']")
+  1013 |   .evaluate(el => getComputedStyle(el).color);
+  1014 | console.log(`Font Size: ${fontSize}, Color: ${color}`);
+  1015 | const roundedFontSize = Math.round(parseFloat(fontSize)) + 'px';
+  1016 | if (roundedFontSize === '18px' && color === 'rgb(0, 0, 255)') {
+  1017 |   console.log('Test Passed: Font size and color are correct.');
+  1018 | } else {
+  1019 |   throw new Error(`Test Failed: Expected Font Size: 18px, Color: rgb(0, 0, 255) but got Font Size: ${fontSize}, Color: ${color}`);
+  1020 | }
+  1021 | await commonSteps.dragAndDrop('job title', 600, 400);
+  1022 | await commonSteps.ClickSavebuttonSignerModal();
+  1023 | await page.locator('//div[contains(@class, "signYourselfBlock")]//i[contains(@class, "fa-gear")]').dblclick();
+  1024 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[7px] w-[60%] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('18');
+  1025 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[33px] md:ml-4 w-[65%] md:w-[full] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('blue');
+  1026 |   await page.getByRole('button', { name: 'Save' }).click();
+  1027 |   const fontSizeJotitle = await page.locator("//textarea[text()='Quality analystAA']")
+> 1028 |   .evaluate(el => getComputedStyle(el).fontSize);
+       |    ^ Error: locator.evaluate: Test timeout of 90000ms exceeded.
+  1029 | const colorJotitle = await page.locator("//textarea[text()='Quality analystAA']")
+  1030 |   .evaluate(el => getComputedStyle(el).color);
+  1031 | console.log(`Font Size: ${fontSizeJotitle}, Color: ${colorJotitle}`);
+  1032 | const roundedFontSizejobtitle = Math.round(parseFloat(fontSizeJotitle)) + 'px';
+  1033 | 
+  1034 | if (roundedFontSizejobtitle === '18px' && colorJotitle === 'rgb(0, 0, 255)') {
+  1035 |   console.log('Test Passed: Font size and color are correct.');
+  1036 | } else {
+  1037 |   throw new Error(`Test Failed: Expected Font Size: 18px, Color: rgb(0, 0, 255) but got Font Size: ${fontSizeJotitle}, Color: ${colorJotitle}`);
+  1038 | }
+  1039 | await commonSteps.dragAndDrop('company', 600, 500);
+  1040 | await commonSteps.ClickSavebuttonSignerModal();
+  1041 | await page.locator('//div[contains(@class, "signYourselfBlock")]//i[contains(@class, "fa-gear")]').dblclick();
+  1042 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[7px] w-[60%] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('18');
+  1043 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[33px] md:ml-4 w-[65%] md:w-[full] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('blue');
+  1044 |   await page.getByRole('button', { name: 'Save' }).click();
+  1045 |  
+  1046 |   const fontSizecompany = await page.locator("//textarea[text()='OpenSign pvt ltd']")
+  1047 |   .evaluate(el => getComputedStyle(el).fontSize);
+  1048 | 
+  1049 | const colorcompany= await page.locator("//textarea[text()='OpenSign pvt ltd']")
+  1050 |   .evaluate(el => getComputedStyle(el).color);
+  1051 | 
+  1052 | console.log(`Font Size: ${fontSizecompany}, Color: ${colorcompany}`);
+  1053 | const roundedFontSizecmp = Math.round(parseFloat(fontSizecompany)) + 'px';
+  1054 | 
+  1055 | if (roundedFontSizecmp === '18px' && colorcompany === 'rgb(0, 0, 255)') {
+  1056 |   console.log('Test Passed: Font size and color are correct.');
+  1057 | } else {
+  1058 |   throw new Error(`Test Failed: Expected Font Size: 18px, Color: rgb(0, 0, 255) but got Font Size: ${fontSizecompany}, Color: ${colorcompany}`);
+  1059 | }
+  1060 | await commonSteps.dragAndDrop('text', 600, 600);
+  1061 | await commonSteps.fillTextField('text','20 wood street sanfransisco');
+  1062 | await commonSteps.ClickSavebuttonSignerModal();
+  1063 | await page.locator('//div[contains(@class, "signYourselfBlock")]//i[contains(@class, "fa-gear")]').dblclick();
+  1064 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[7px] w-[60%] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('18');
+  1065 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[33px] md:ml-4 w-[65%] md:w-[full] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('blue');
+  1066 |   await page.getByRole('button', { name: 'Save' }).click();
+  1067 |  
+  1068 |   const fontSizetext = await page.locator("//textarea[text()='20 wood street sanfransisco']")
+  1069 |   .evaluate(el => getComputedStyle(el).fontSize);
+  1070 | 
+  1071 | const colortext = await page.locator("//textarea[text()='20 wood street sanfransisco']")
+  1072 |   .evaluate(el => getComputedStyle(el).color);
+  1073 | 
+  1074 | console.log(`Font Size: ${fontSizetext }, Color: ${colortext}`);
+  1075 | const roundedFontSizetext = Math.round(parseFloat(fontSizetext)) + 'px';
+  1076 | 
+  1077 | if (roundedFontSizetext === '18px' && colortext === 'rgb(0, 0, 255)'){
+  1078 |   console.log('Test Passed: Font size and color are correct.');
+  1079 | } else {
+  1080 |   throw new Error(`Test Failed: Expected Font Size: 18px, Color: rgb(0, 0, 255) but got Font Size: ${fontSizetext }, Color: ${colortext }`);
+  1081 | }
+  1082 | await commonSteps.dragAndDrop('email', 600, 700);
+  1083 | await commonSteps.ClickSavebuttonSignerModal();
+  1084 | await page.locator('//div[contains(@class, "signYourselfBlock")]//i[contains(@class, "fa-gear")]').dblclick();
+  1085 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[7px] w-[60%] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('18');
+  1086 | await page.locator('//dialog[@id="selectSignerModal"]//select[@class="ml-[33px] md:ml-4 w-[65%] md:w-[full] op-select op-select-bordered op-select-sm focus:outline-none hover:border-base-content text-xs"]').selectOption('blue');
+  1087 |   await page.getByRole('button', { name: 'Save' }).click();
+  1088 |  
+  1089 |   const fontSizeemail = await page.locator("//textarea[text()='pravin+testaccount@nxglabs.in']").evaluate(el => getComputedStyle(el).fontSize);
+  1090 | 
+  1091 | const coloremail = await page.locator("//textarea[text()='pravin+testaccount@nxglabs.in']").evaluate(el => getComputedStyle(el).color);
+  1092 | 
+  1093 | console.log(`Font Size: ${fontSizeemail}, Color: ${coloremail}`);
+  1094 | const roundedFontSizeemail = Math.round(parseFloat(fontSizeemail)) + 'px';
+  1095 | 
+  1096 | if (roundedFontSizeemail === '18px' && coloremail === 'rgb(0, 0, 255)') {
+  1097 |   console.log('Test Passed: Font size and color are correct.');
+  1098 | } else {
+  1099 |   throw new Error(`Test Failed: Expected Font Size: 18px, Color: rgb(0, 0, 255) but got Font Size: ${fontSizeemail }, Color: ${coloremail }`);
+  1100 | }
+  1101 | await commonSteps.clickFinishButtonOnPlaceholder();
+  1102 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  1103 | });
+  1104 | test('Verify that name,job title, company, checkbox, image and email widgets Copy function correctly in Sign Yourself.', async ({ page }) => {
+  1105 |   const commonSteps = new CommonSteps(page);
+  1106 |   // Step 1: Navigate to Base URL and log in
+  1107 |   await commonSteps.navigateToBaseUrl();
+  1108 |   await commonSteps.login();
+  1109 | //const title = await page.title()
+  1110 |   //Expects page to have a heading with the name of dashboard.
+  1111 | //expect(title).toBe('Dashboard - OpenSign™');
+  1112 | 
+  1113 | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  1114 |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  1115 |   await page.locator('input[name="Note"]').click();
+  1116 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  1117 | await page.locator('input[type="file"]').click();
+  1118 | const fileChooser = await fileChooserPromise;
+  1119 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  1120 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  1121 | await page.getByRole('button', { name: 'Next' }).click();
+  1122 | await page.waitForLoadState("networkidle");
+  1123 | await page.waitForSelector('//div[@class=\'react-pdf__Document\']', { timeout: 90000 }); 
+  1124 | await page.waitForLoadState("networkidle");
+  1125 | await page.locator('//div[@data-tut="addWidgets"]//button[@aria-label="signature"]').waitFor({ state: 'visible', timeout: 90000 });
+  1126 | await page.waitForLoadState("networkidle");
+  1127 | await commonSteps.dragAndDrop('signature', 600, 200);
+  1128 | 
+```

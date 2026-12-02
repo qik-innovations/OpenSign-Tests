@@ -1,0 +1,479 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: MainAppPages/SignYourSelf.spec.js >> Sign yourself >> Verify that signature widgets Copy widget next to current widget function correctly in Sign Yourself.
+- Location: tests/MainAppPages/SignYourSelf.spec.js:539:1
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]')
+    - locator resolved to <i class="fa-light fa-copy icon text-[#188ae2] right-[12px] -top-[18px] "></i>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    161 × waiting for element to be visible, enabled and stable
+        - element is visible, enabled and stable
+        - scrolling into view if needed
+        - done scrolling
+        - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+      - retrying click action
+        - waiting 500ms
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Open navigation" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: 
+        - button [ref=e12] [cursor=pointer]:
+          - img "logo" [ref=e13]
+      - generic [ref=e14]:
+        - button "Billing" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: TEAM
+        - button "Open app drawer" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+        - button "Profile" [ref=e21] [cursor=pointer]:
+          - img "img" [ref=e22]
+        - button "Open profile menu" [ref=e23] [cursor=pointer]: Pravin Testing account
+        - generic [ref=e24]:
+          - button "Open profile menu" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: 
+          - text:        
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - generic [ref=e29]:
+        - button "Profile" [ref=e30] [cursor=pointer]:
+          - img "Profile" [ref=e31]
+        - generic:
+          - button "Pravin Testing account" [ref=e32] [cursor=pointer]
+          - button "OpenSign pvt ltd" [ref=e33] [cursor=pointer]
+      - menubar "OpenSign Sidebar Navigation" [ref=e34]:
+        - list [ref=e35]:
+          - menuitem "Dashboard" [ref=e36]:
+            - generic [ref=e37]: 
+          - menuitem "Sign yourself" [ref=e40]:
+            - generic [ref=e41]: 
+          - menuitem "Request signatures" [ref=e44]:
+            - generic [ref=e45]: 
+          - button " Templates" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 
+            - generic [ref=e51]:
+              - generic [ref=e52]: Templates
+              - generic [ref=e53]: 
+          - menuitem "OpenSign™ Drive" [ref=e54]:
+            - generic [ref=e55]: 
+          - button " Documents" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 
+            - generic [ref=e61]:
+              - generic [ref=e62]: Documents
+              - generic [ref=e63]: 
+          - menuitem "Contactbook" [ref=e64]:
+            - generic [ref=e65]: 
+          - button " Settings" [ref=e68] [cursor=pointer]:
+            - generic [ref=e69]: 
+            - generic [ref=e71]:
+              - generic [ref=e72]: Settings
+              - generic [ref=e73]: 
+      - generic:
+        - link "OpenSign's Github" [ref=e74]:
+          - /url: https://github.com/opensignlabs/opensign
+          - generic [ref=e75]: 
+        - link "OpenSign's LinkedIn" [ref=e77]:
+          - /url: https://www.linkedin.com/company/opensign%E2%84%A2/
+          - generic [ref=e78]: 
+        - link "OpenSign's Twitter" [ref=e80]:
+          - /url: https://www.twitter.com/opensignlabs
+          - generic [ref=e81]: 
+        - link "OpenSign's Discord" [ref=e83]:
+          - /url: https://discord.com/invite/xe9TDuyAyj
+          - generic [ref=e84]: 
+    - main [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Pages
+            - button "+ Add pages" [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]: +
+              - generic [ref=e106]: Add pages
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - button "Add pages" [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: +
+              - button "Delete page" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]: 
+              - button "Reorder pages" [ref=e113] [cursor=pointer]:
+                - generic [ref=e114]: 
+              - button "Zoom in" [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: 
+              - button "Rotate right" [ref=e117] [cursor=pointer]:
+                - generic [ref=e118]: 
+              - button "Rotate left" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]: 
+              - button "Zoom out" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]: 
+            - generic [ref=e123]:
+              - generic [ref=e125]:
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - button [disabled]:
+                      - generic: 
+                    - generic [ref=e128]: 1 of 3
+                    - button [ref=e129] [cursor=pointer]:
+                      - generic [ref=e130]: 
+                  - text:  
+                - generic [ref=e132]:
+                  - button "Back" [ref=e133] [cursor=pointer]
+                  - button "Finish" [ref=e134] [cursor=pointer]
+              - generic [ref=e143]:
+                - generic [ref=e144] [cursor=pointer]: 
+                - generic [ref=e145] [cursor=pointer]: 
+                - img "signature" [ref=e146]
+          - generic [ref=e158]:
+            - generic [ref=e160]:
+              - text: Widgets
+              - superscript [ref=e161]:
+                - generic [ref=e162] [cursor=pointer]: "?"
+            - list "Add widgets" [ref=e163]:
+              - button "signature" [ref=e165]:
+                - generic "signature" [ref=e166] [cursor=pointer]:
+                  - generic [ref=e167]:
+                    - generic [ref=e168]:
+                      - generic [ref=e169]: 
+                      - generic [ref=e170]: signature
+                    - generic [ref=e171]: 
+              - button "stamp" [ref=e174]:
+                - generic "stamp" [ref=e175] [cursor=pointer]:
+                  - generic [ref=e176]:
+                    - generic [ref=e177]:
+                      - generic [ref=e178]: 
+                      - generic [ref=e179]: stamp
+                    - generic [ref=e180]: 
+              - button "initials" [ref=e183]:
+                - generic "initials" [ref=e184] [cursor=pointer]:
+                  - generic [ref=e185]:
+                    - generic [ref=e186]:
+                      - generic [ref=e187]: 
+                      - generic [ref=e188]: initials
+                    - generic [ref=e189]: 
+              - button "number" [ref=e192]:
+                - generic "number" [ref=e193] [cursor=pointer]:
+                  - generic [ref=e194]:
+                    - generic [ref=e195]:
+                      - generic [ref=e196]: 
+                      - generic [ref=e197]: number
+                    - generic [ref=e198]: "#"
+              - button "name" [ref=e201]:
+                - generic "name" [ref=e202] [cursor=pointer]:
+                  - generic [ref=e203]:
+                    - generic [ref=e204]:
+                      - generic [ref=e205]: 
+                      - generic [ref=e206]: name
+                    - generic [ref=e207]: 
+              - button "job title" [ref=e210]:
+                - generic "job title" [ref=e211] [cursor=pointer]:
+                  - generic [ref=e212]:
+                    - generic [ref=e213]:
+                      - generic [ref=e214]: 
+                      - generic [ref=e215]: job title
+                    - generic [ref=e216]: 
+              - button "company" [ref=e219]:
+                - generic "company" [ref=e220] [cursor=pointer]:
+                  - generic [ref=e221]:
+                    - generic [ref=e222]:
+                      - generic [ref=e223]: 
+                      - generic [ref=e224]: company
+                    - generic [ref=e225]: 
+              - button "email" [ref=e228]:
+                - generic "email" [ref=e229] [cursor=pointer]:
+                  - generic [ref=e230]:
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: 
+                      - generic [ref=e233]: email
+                    - generic [ref=e234]: 
+              - button "date" [ref=e237]:
+                - generic "date" [ref=e238] [cursor=pointer]:
+                  - generic [ref=e239]:
+                    - generic [ref=e240]:
+                      - generic [ref=e241]: 
+                      - generic [ref=e242]: date
+                    - generic [ref=e243]: 
+              - button "text" [ref=e246]:
+                - generic "text" [ref=e247] [cursor=pointer]:
+                  - generic [ref=e248]:
+                    - generic [ref=e249]:
+                      - generic [ref=e250]: 
+                      - generic [ref=e251]: text
+                    - generic [ref=e252]: 
+              - button "cells" [ref=e255]:
+                - generic "cells" [ref=e256] [cursor=pointer]:
+                  - generic [ref=e257]:
+                    - generic [ref=e258]:
+                      - generic [ref=e259]: 
+                      - generic [ref=e260]: cells
+                    - generic [ref=e261]: 
+              - button "checkbox" [ref=e264]:
+                - generic "checkbox" [ref=e265] [cursor=pointer]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: 
+                      - generic [ref=e269]: checkbox
+                    - generic [ref=e270]: 
+              - button "image" [ref=e273]:
+                - generic "image" [ref=e274] [cursor=pointer]:
+                  - generic [ref=e275]:
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: 
+                      - generic [ref=e278]: image
+                    - generic [ref=e279]: 
+              - button "QES" [ref=e282]:
+                - generic "QES" [ref=e283] [cursor=pointer]:
+                  - generic [ref=e284]:
+                    - generic [ref=e285]:
+                      - generic [ref=e286]: 
+                      - generic [ref=e287]: QES
+                    - generic [ref=e288]: 
+        - generic [ref=e290]:
+          - complementary [ref=e292]:
+            - paragraph [ref=e293]:
+              - text: All rights reserved © 2026
+              - 'link "OpenSign™ ( version: v3.3.0)" [ref=e294] [cursor=pointer]':
+                - /url: https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.0
+          - button "Scroll to top" [ref=e295] [cursor=pointer]:
+            - generic [ref=e296]: 
+```
+
+# Test source
+
+```ts
+  462 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  463 | await page.locator('input[type="file"]').click();
+  464 | const fileChooser = await fileChooserPromise;
+  465 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  466 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  467 | await page.getByRole('button', { name: 'Next' }).click();
+  468 | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  469 | // Loop until the copy widget modal becomes visible
+  470 | while (true) {
+  471 |   // Click on the signature widget
+  472 |   await page
+  473 |     .locator('//div[@class="flex items-stretch justify-center"]//img[@alt="signature"]')
+  474 |     .click();
+  475 | 
+  476 |   // Close signer modal if visible
+  477 |   await commonSteps.clickCloseButtonInSignerModal();
+  478 | 
+  479 |   // Attempt to open the Copy option and check if modal appears
+  480 |   const isCopyModalVisible = await commonSteps.ClickCopyOption();
+  481 | 
+  482 |   // Break the loop if the modal appeared
+  483 |   if (isCopyModalVisible) {
+  484 |     break;
+  485 |   }
+  486 | 
+  487 |   // Small delay to prevent excessively fast interactions
+  488 |   await page.waitForTimeout(500);
+  489 | }
+  490 | 
+  491 | await page.getByRole('radio', { name: 'All pages but last' }).check();
+  492 | await page.getByRole('button', { name: 'Apply' }).click();
+  493 |   const signatures = page.getByRole('img', { name: 'signature' });
+  494 | await expect(signatures).toHaveCount(2);
+  495 | await commonSteps.clickFinishButtonOnPlaceholder();
+  496 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  497 | });
+  498 | test('Verify that signature widgets Copy widget to all pages but first function correctly in Sign Yourself.', async ({ page }) => {
+  499 |   const commonSteps = new CommonSteps(page);
+  500 |   // Step 1: Navigate to Base URL and log in
+  501 |   await commonSteps.navigateToBaseUrl();
+  502 |   await commonSteps.login();
+  503 | //const title = await page.title()
+  504 |   //Expects page to have a heading with the name of dashboard.
+  505 | //expect(title).toBe('Dashboard - OpenSign™');
+  506 | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  507 |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  508 |   await page.locator('input[name="Note"]').click();
+  509 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  510 | await page.locator('input[type="file"]').click();
+  511 | const fileChooser = await fileChooserPromise;
+  512 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  513 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  514 | await page.getByRole('button', { name: 'Next' }).click();
+  515 | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  516 |   while (true) {
+  517 |     await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="signature"]').click();
+  518 |        // Close the signer modal if it's open
+  519 |     await commonSteps.clickCloseButtonInSignerModal();
+  520 |     await commonSteps.ClickCopyOption();
+  521 |     //await page.locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]').click();
+  522 |     const isVisible = await page.locator('//h3[text()="Copy widget to"]').isVisible();
+  523 |     
+  524 |     if (isVisible) {
+  525 |         console.log('"Copy widget to" is visible. Stopping the loop.');
+  526 |         break; // Exit loop once the element is visible
+  527 |     }
+  528 |   
+  529 |     await page.waitForTimeout(5000); // Small delay to prevent rapid clicking
+  530 |   }
+  531 |   await page.getByText('All pages but first').click();
+  532 | await page.getByRole('button', { name: 'Apply' }).click();
+  533 |  const signatures = page.getByRole('img', { name: 'signature' });
+  534 | 
+  535 | await expect(signatures).toHaveCount(3);
+  536 | await commonSteps.clickFinishButtonOnPlaceholder();
+  537 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  538 | });
+  539 | test('Verify that signature widgets Copy widget next to current widget function correctly in Sign Yourself.', async ({ page }) => {
+  540 |   const commonSteps = new CommonSteps(page);
+  541 |   // Step 1: Navigate to Base URL and log in
+  542 |   await commonSteps.navigateToBaseUrl();
+  543 |   await commonSteps.login();
+  544 | //const title = await page.title()
+  545 |   //Expects page to have a heading with the name of dashboard.
+  546 | //expect(title).toBe('Dashboard - OpenSign™');
+  547 | 
+  548 | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  549 |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  550 |   await page.locator('input[name="Note"]').click();
+  551 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  552 | await page.locator('input[type="file"]').click();
+  553 | const fileChooser = await fileChooserPromise;
+  554 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  555 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  556 | await page.getByRole('button', { name: 'Next' }).click();
+  557 | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  558 | while (true) {
+  559 |   await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="signature"]').click();
+  560 |      // Close the signer modal if it's open
+  561 |     await commonSteps.clickCloseButtonInSignerModal();
+> 562 |   await page.locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]').click();
+      |                                                                                       ^ Error: locator.click: Test timeout of 90000ms exceeded.
+  563 |   const isVisible = await page.locator('//h3[text()="Copy widget to"]').isVisible();
+  564 |   
+  565 |   if (isVisible) {
+  566 |       console.log('"Copy widget to" is visible. Stopping the loop.');
+  567 |       break; // Exit loop once the element is visible
+  568 |   }
+  569 | 
+  570 |   await page.waitForTimeout(500); // Small delay to prevent rapid clicking
+  571 | }
+  572 | await page.getByText('Next to current widget').click();
+  573 | await page.getByRole('button', { name: 'Apply' }).click();
+  574 | const elements = await page.getByRole('img', { name: 'signature' }).all();
+  575 | // Verify that exactly two elements are present
+  576 | expect(elements.length).toBe(2); 
+  577 | await commonSteps.clickFinishButtonOnPlaceholder();
+  578 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  579 | });
+  580 | test('Verify that stamp widgets Copy widget to all pages function correctly in Sign Yourself.', async ({ page }) => {
+  581 |   const commonSteps = new CommonSteps(page);
+  582 |   // Step 1: Navigate to Base URL and log in
+  583 |   await commonSteps.navigateToBaseUrl();
+  584 |   await commonSteps.login();
+  585 | //const title = await page.title()
+  586 |   //Expects page to have a heading with the name of dashboard.
+  587 | //expect(title).toBe('Dashboard - OpenSign™');
+  588 | 
+  589 | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  590 |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  591 |   await page.locator('input[name="Note"]').click();
+  592 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  593 | await page.locator('input[type="file"]').click();
+  594 | const fileChooser = await fileChooserPromise;
+  595 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  596 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  597 | await page.getByRole('button', { name: 'Next' }).click();
+  598 | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  599 | await commonSteps.dragAndDrop('stamp', 600, 250);
+  600 | await commonSteps.uploadStamp();
+  601 | await commonSteps.ClickSavebuttonSignerModal();
+  602 | while (true) {
+  603 |   await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="stamp"]').click();
+  604 |      // Close the signer modal if it's open
+  605 |     await commonSteps.clickCloseButtonInSignerModal();
+  606 |   await page.locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]').click();
+  607 |   const isVisible = await page.locator('//h3[text()="Copy widget to"]').isVisible();
+  608 |   
+  609 |   if (isVisible) {
+  610 |       console.log('"Copy widget to" is visible. Stopping the loop.');
+  611 |       break; // Exit loop once the element is visible
+  612 |   }
+  613 | 
+  614 |   await page.waitForTimeout(500); // Small delay to prevent rapid clicking
+  615 | }
+  616 | await page.getByRole('button', { name: 'Apply' }).click();
+  617 |  const stamp = page.getByRole('img', { name: 'stamp' });
+  618 | await expect(stamp).toHaveCount(3);
+  619 | await commonSteps.clickFinishButtonOnPlaceholder();
+  620 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  621 | });
+  622 | test('Verify that stamp widgets Copy widget to all pages but last function correctly in Sign Yourself.', async ({ page }) => {
+  623 |   const commonSteps = new CommonSteps(page);
+  624 |   // Step 1: Navigate to Base URL and log in
+  625 |   await commonSteps.navigateToBaseUrl();
+  626 |   await commonSteps.login();
+  627 | //const title = await page.title()
+  628 |   //Expects page to have a heading with the name of dashboard.
+  629 | //expect(title).toBe('Dashboard - OpenSign™');
+  630 | 
+  631 | await page.getByRole('menuitem', { name: 'Sign yourself' }).click();
+  632 |   await page.locator('input[name="Name"]').fill('Offer Letter for QA1144');
+  633 |   await page.locator('input[name="Note"]').click();
+  634 |   const fileChooserPromise = page.waitForEvent('filechooser');
+  635 | await page.locator('input[type="file"]').click();
+  636 | const fileChooser = await fileChooserPromise;
+  637 | await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
+  638 | await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
+  639 | await page.getByRole('button', { name: 'Next' }).click();
+  640 | await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+  641 | await commonSteps.dragAndDrop('stamp', 600, 250);
+  642 | await commonSteps.uploadStamp();
+  643 | await commonSteps.ClickSavebuttonSignerModal();                            
+  644 | while (true) {
+  645 |     await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="stamp"]').click();
+  646 |       await commonSteps.clickCloseButtonInSignerModal();
+  647 |   await page.locator('//i[contains(@class, "fa-copy") and contains(@class, "icon")]').click();
+  648 |   const isVisible = await page.locator('//h3[text()="Copy widget to"]').isVisible();
+  649 |   if (isVisible) {
+  650 |       console.log('"Copy widget to" is visible. Stopping the loop.');
+  651 |       break; // Exit loop once the element is visible
+  652 |   }
+  653 | 
+  654 |   await page.waitForTimeout(500); // Small delay to prevent rapid clicking
+  655 | }
+  656 | await page.getByRole('radio', { name: 'All pages but last' }).check();
+  657 | await page.getByRole('button', { name: 'Apply' }).click();
+  658 |    const stamp = page.getByRole('img', { name: 'stamp' });
+  659 | await expect(stamp).toHaveCount(2);
+  660 | await commonSteps.clickFinishButtonOnPlaceholder();
+  661 | await page.getByText('Successfully signed!').waitFor({ timeout: 120000 });
+  662 | });
+```

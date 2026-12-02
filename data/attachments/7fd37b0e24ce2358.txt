@@ -1,0 +1,46 @@
+Browser: chromium, Version: 151.0.7922.34, OS: linux
+Dragging 'signature' from (1031.5625, 213.296875) to (600, 200)
+Dragged and dropped widget 'signature' to (600, 200).
+Save button clicked successfully!
+Dragging 'stamp' from (1187.3203125, 213.296875) to (600, 350)
+Dragged and dropped widget 'stamp' to (600, 350).
+Image Path: /home/runner/work/OpenSign-Tests/OpenSign-Tests/tests/TestData/Images/stamp.jpg
+Stamp image uploaded successfully.
+Save button in signer modal clicked.
+Dragging 'initials' from (1031.5625, 268.296875) to (600, 400)
+Dragged and dropped widget 'initials' to (600, 400).
+Save button in signer modal clicked.
+Dragging 'name' from (1031.5625, 323.296875) to (600, 300)
+Dragged and dropped widget 'name' to (600, 300).
+Filled 'please enter text' widget with value 'Pravin Testing account'.
+Save button in signer modal clicked.
+Dragging 'job title' from (1187.3203125, 323.296875) to (600, 400)
+Dragged and dropped widget 'job title' to (600, 400).
+Filled 'please enter text' widget with value 'Quality analystAA'.
+Save button in signer modal clicked.
+Dragging 'company' from (1031.5625, 378.296875) to (600, 430)
+Dragged and dropped widget 'company' to (600, 430).
+Filled 'please enter text' widget with value 'OpenSign pvt ltd'.
+Save button in signer modal clicked.
+Dragging 'text' from (1187.3203125, 433.296875) to (600, 500)
+Dragged and dropped widget 'text' to (600, 500).
+Filled 'text' widget with value '20 wood street sanfransisco'.
+Save button in signer modal clicked.
+Dragging 'date' from (1031.5625, 433.296875) to (600, 520)
+Dragged and dropped widget 'date' to (600, 520).
+Today's date: 12/02/2026
+Date field clicked on the signer modal.
+Date with aria-label 'Choose Friday, December 4th, 2026' selected from the calendar.
+Save button in signer modal clicked.
+Dragging 'checkbox' from (1187.3203125, 488.296875) to (600, 530)
+Dragged and dropped widget 'checkbox' to (600, 530).
+Save button in signer modal clicked.
+Dragging 'image' from (1031.5625, 543.296875) to (600, 570)
+Dragged and dropped widget 'image' to (600, 570).
+Image uploaded successfully.
+Save button in signer modal clicked.
+Dragging 'email' from (1187.3203125, 378.296875) to (600, 620)
+Dragged and dropped widget 'email' to (600, 620).
+Filled Email field with value 'pravin+testaccount@nxglabs.in'.
+Save button in signer modal clicked.
+Finish button on placeholder clicked.

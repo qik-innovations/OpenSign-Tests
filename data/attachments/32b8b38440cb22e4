@@ -1,0 +1,441 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: MainAppPages/SignYourSelf.spec.js >> Sign yourself >> Verify that signature widgets Copy widget to all pages but first function correctly in Sign Yourself.
+- Location: tests/MainAppPages/SignYourSelf.spec.js:498:1
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for locator('//i[contains(@class,"fa-copy") and contains(@class,"icon")]')
+    - locator resolved to <i class="fa-light fa-copy icon text-[#188ae2] right-[12px] -top-[18px] "></i>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    160 × waiting for element to be visible, enabled and stable
+        - element is visible, enabled and stable
+        - scrolling into view if needed
+        - done scrolling
+        - <div class="os-pdf-header  flex flex-wrap justify-between items-center w-full gap-y-1 ml-1">…</div> from <div class="os-pdf-toolbar flex py-[5px]">…</div> subtree intercepts pointer events
+      - retrying click action
+        - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Open navigation" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: 
+        - button [ref=e12] [cursor=pointer]:
+          - img "logo" [ref=e13]
+      - generic [ref=e14]:
+        - button "Billing" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: TEAM
+        - button "Open app drawer" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+        - button "Profile" [ref=e21] [cursor=pointer]:
+          - img "img" [ref=e22]
+        - button "Open profile menu" [ref=e23] [cursor=pointer]: Pravin Testing account
+        - generic [ref=e24]:
+          - button "Open profile menu" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: 
+          - text:        
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - generic [ref=e29]:
+        - button "Profile" [ref=e30] [cursor=pointer]:
+          - img "Profile" [ref=e31]
+        - generic:
+          - button "Pravin Testing account" [ref=e32] [cursor=pointer]
+          - button "OpenSign pvt ltd" [ref=e33] [cursor=pointer]
+      - menubar "OpenSign Sidebar Navigation" [ref=e34]:
+        - list [ref=e35]:
+          - menuitem "Dashboard" [ref=e36]:
+            - generic [ref=e37]: 
+          - menuitem "Sign yourself" [ref=e40]:
+            - generic [ref=e41]: 
+          - menuitem "Request signatures" [ref=e44]:
+            - generic [ref=e45]: 
+          - button " Templates" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 
+            - generic [ref=e51]:
+              - generic [ref=e52]: Templates
+              - generic [ref=e53]: 
+          - menuitem "OpenSign™ Drive" [ref=e54]:
+            - generic [ref=e55]: 
+          - button " Documents" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: 
+            - generic [ref=e61]:
+              - generic [ref=e62]: Documents
+              - generic [ref=e63]: 
+          - menuitem "Contactbook" [ref=e64]:
+            - generic [ref=e65]: 
+          - button " Settings" [ref=e68] [cursor=pointer]:
+            - generic [ref=e69]: 
+            - generic [ref=e71]:
+              - generic [ref=e72]: Settings
+              - generic [ref=e73]: 
+      - generic:
+        - link "OpenSign's Github" [ref=e74]:
+          - /url: https://github.com/opensignlabs/opensign
+          - generic [ref=e75]: 
+        - link "OpenSign's LinkedIn" [ref=e77]:
+          - /url: https://www.linkedin.com/company/opensign%E2%84%A2/
+          - generic [ref=e78]: 
+        - link "OpenSign's Twitter" [ref=e80]:
+          - /url: https://www.twitter.com/opensignlabs
+          - generic [ref=e81]: 
+        - link "OpenSign's Discord" [ref=e83]:
+          - /url: https://discord.com/invite/xe9TDuyAyj
+          - generic [ref=e84]: 
+    - main [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Pages
+            - button "+ Add pages" [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]: +
+              - generic [ref=e106]: Add pages
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - button "Add pages" [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: +
+              - button "Delete page" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]: 
+              - button "Reorder pages" [ref=e113] [cursor=pointer]:
+                - generic [ref=e114]: 
+              - button "Zoom in" [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: 
+              - button "Rotate right" [ref=e117] [cursor=pointer]:
+                - generic [ref=e118]: 
+              - button "Rotate left" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]: 
+              - button "Zoom out" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]: 
+            - generic [ref=e123]:
+              - generic [ref=e125]:
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - button [disabled]:
+                      - generic: 
+                    - generic [ref=e128]: 1 of 3
+                    - button [ref=e129] [cursor=pointer]:
+                      - generic [ref=e130]: 
+                  - text:  
+                - generic [ref=e132]:
+                  - button "Back" [ref=e133] [cursor=pointer]
+                  - button "Finish" [ref=e134] [cursor=pointer]
+              - generic [ref=e143]:
+                - generic [ref=e144] [cursor=pointer]: 
+                - generic [ref=e145] [cursor=pointer]: 
+                - img "signature" [ref=e146]
+          - generic [ref=e158]:
+            - generic [ref=e160]:
+              - text: Widgets
+              - superscript [ref=e161]:
+                - generic [ref=e162] [cursor=pointer]: "?"
+            - list "Add widgets" [ref=e163]:
+              - button "signature" [ref=e165]:
+                - generic "signature" [ref=e166] [cursor=pointer]:
+                  - generic [ref=e167]:
+                    - generic [ref=e168]:
+                      - generic [ref=e169]: 
+                      - generic [ref=e170]: signature
+                    - generic [ref=e171]: 
+              - button "stamp" [ref=e174]:
+                - generic "stamp" [ref=e175] [cursor=pointer]:
+                  - generic [ref=e176]:
+                    - generic [ref=e177]:
+                      - generic [ref=e178]: 
+                      - generic [ref=e179]: stamp
+                    - generic [ref=e180]: 
+              - button "initials" [ref=e183]:
+                - generic "initials" [ref=e184] [cursor=pointer]:
+                  - generic [ref=e185]:
+                    - generic [ref=e186]:
+                      - generic [ref=e187]: 
+                      - generic [ref=e188]: initials
+                    - generic [ref=e189]: 
+              - button "number" [ref=e192]:
+                - generic "number" [ref=e193] [cursor=pointer]:
+                  - generic [ref=e194]:
+                    - generic [ref=e195]:
+                      - generic [ref=e196]: 
+                      - generic [ref=e197]: number
+                    - generic [ref=e198]: "#"
+              - button "name" [ref=e201]:
+                - generic "name" [ref=e202] [cursor=pointer]:
+                  - generic [ref=e203]:
+                    - generic [ref=e204]:
+                      - generic [ref=e205]: 
+                      - generic [ref=e206]: name
+                    - generic [ref=e207]: 
+              - button "job title" [ref=e210]:
+                - generic "job title" [ref=e211] [cursor=pointer]:
+                  - generic [ref=e212]:
+                    - generic [ref=e213]:
+                      - generic [ref=e214]: 
+                      - generic [ref=e215]: job title
+                    - generic [ref=e216]: 
+              - button "company" [ref=e219]:
+                - generic "company" [ref=e220] [cursor=pointer]:
+                  - generic [ref=e221]:
+                    - generic [ref=e222]:
+                      - generic [ref=e223]: 
+                      - generic [ref=e224]: company
+                    - generic [ref=e225]: 
+              - button "email" [ref=e228]:
+                - generic "email" [ref=e229] [cursor=pointer]:
+                  - generic [ref=e230]:
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: 
+                      - generic [ref=e233]: email
+                    - generic [ref=e234]: 
+              - button "date" [ref=e237]:
+                - generic "date" [ref=e238] [cursor=pointer]:
+                  - generic [ref=e239]:
+                    - generic [ref=e240]:
+                      - generic [ref=e241]: 
+                      - generic [ref=e242]: date
+                    - generic [ref=e243]: 
+              - button "text" [ref=e246]:
+                - generic "text" [ref=e247] [cursor=pointer]:
+                  - generic [ref=e248]:
+                    - generic [ref=e249]:
+                      - generic [ref=e250]: 
+                      - generic [ref=e251]: text
+                    - generic [ref=e252]: 
+              - button "cells" [ref=e255]:
+                - generic "cells" [ref=e256] [cursor=pointer]:
+                  - generic [ref=e257]:
+                    - generic [ref=e258]:
+                      - generic [ref=e259]: 
+                      - generic [ref=e260]: cells
+                    - generic [ref=e261]: 
+              - button "checkbox" [ref=e264]:
+                - generic "checkbox" [ref=e265] [cursor=pointer]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: 
+                      - generic [ref=e269]: checkbox
+                    - generic [ref=e270]: 
+              - button "image" [ref=e273]:
+                - generic "image" [ref=e274] [cursor=pointer]:
+                  - generic [ref=e275]:
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: 
+                      - generic [ref=e278]: image
+                    - generic [ref=e279]: 
+              - button "QES" [ref=e282]:
+                - generic "QES" [ref=e283] [cursor=pointer]:
+                  - generic [ref=e284]:
+                    - generic [ref=e285]:
+                      - generic [ref=e286]: 
+                      - generic [ref=e287]: QES
+                    - generic [ref=e288]: 
+        - generic [ref=e290]:
+          - complementary [ref=e292]:
+            - paragraph [ref=e293]:
+              - text: All rights reserved © 2026
+              - 'link "OpenSign™ ( version: v3.3.0)" [ref=e294] [cursor=pointer]':
+                - /url: https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.0
+          - button "Scroll to top" [ref=e295] [cursor=pointer]:
+            - generic [ref=e296]: 
+```
+
+# Test source
+
+```ts
+  600 |  async clickDateFieldOnTheSignerPad(dateString) {
+  601 | 
+  602 |     const page = this.page;
+  603 |     await allure.step(`Select date field with value '${dateString}'`, async () => {
+  604 |       await page.locator(`//div[@class='flex justify-center']//div[@class='react-datepicker__input-container']//div[contains(text(), '${dateString}')]`).click({ force: true });
+  605 |       console.log(`Date field with value '${dateString}' clicked on the signer modal.`);
+  606 |     });
+  607 |   } 
+  608 |   async clickDateFieldOnTheSignerPad_Without_date() {
+  609 |     const page = this.page;
+  610 |     await allure.step(`click on the date field on the signer pad`, async () => {
+  611 |       await page.locator(`//div[@class='flex justify-center']//div[@class='react-datepicker__input-container']//div[contains(text(), 'Select date')]`).click({ force: true });
+  612 |       console.log(`Date field clicked on the signer modal.`);
+  613 |     });
+  614 |   }
+  615 |   async selectCalendarDateByLabel(label) {
+  616 |     const page = this.page;
+  617 |     await allure.step(`Select date from calendar by aria-label '${label}'`, async () => {
+  618 |       const targetXPath = `//div[@aria-label="${label}"]`;
+  619 |       await page.locator(targetXPath).click();
+  620 |       console.log(`Date with aria-label '${label}' selected from the calendar.`);
+  621 |     });
+  622 |   }
+  623 | 
+  624 |   async fillGenericTextWidget(placeholder, value) {
+  625 |     const page = this.page;
+  626 |     await allure.step(`Fill generic text widget '${placeholder}'`, async () => {
+  627 |       await page.locator(`//div[@class="signYourselfBlock react-draggable" and .//textarea[@placeholder="${placeholder}"]]`).click();
+  628 |       await page.locator(`//span[text()="Text"]/ancestor::div[contains(@class, "p-1")]//input[@type="text" and @placeholder="${placeholder}"]`).fill(value);
+  629 |     });
+  630 |   }
+  631 | 
+  632 |   async clickNextButtonInSignerModal() {
+  633 |     await this.page.getByRole('button', { name: 'Next Field ' }).click();
+  634 |     console.log('Next button in signer modal clicked.');
+  635 |   }
+  636 | 
+  637 |   async clickCloseButtonInSignerModal() {
+  638 |     await this.page.locator('#selectSignerModal')
+  639 |       .getByRole('button', { name: 'Close', exact: true })
+  640 |       .click();
+  641 |     console.log('Close button in signer modal clicked.');
+  642 |   }
+  643 |  async clickDoneButtonInSignerModal() {
+  644 |     await this.page.locator('#selectSignerModal').getByRole('button', { name: 'Done' }).click();
+  645 |     console.log('Done button in signer modal clicked.');
+  646 |   }
+  647 |   async clickFinishButtonInSignerModal() {
+  648 |     await this.page.locator('#selectSignerModal').getByRole('button', { name: 'Finish' }).click();
+  649 |     console.log('Finish button in signer modal clicked.');
+  650 |   }
+  651 | 
+  652 |   async clickFinishButtonOnPlaceholder() {
+  653 |     await this.page.getByRole('button', { name: 'Finish' }).click();
+  654 |     console.log('Finish button on placeholder clicked.');
+  655 |   }
+  656 | async ClickSavebuttonSignerModal() {
+  657 |   await this.page.locator(`//dialog[@id='selectSignerModal']//button[text()='Save']`).click();
+  658 |     console.log('Save button in signer modal clicked.');
+  659 |   }
+  660 | async ClickApplybuttonSignerModal() {
+  661 |   await this.page.locator(`//dialog[@id='selectSignerModal']//button[text()='Apply']`).click();
+  662 |     console.log('Apply button in signer modal clicked.');
+  663 |   }
+  664 |  
+  665 |   async getWidgetIdByLabel(label) {
+  666 |     return await this.page.evaluate((labelText) => {
+  667 |       const xpath = labelText === 'Choose One'
+  668 |         ? `//div[div[text()='${labelText}']]/ancestor::div[contains(@class, 'signYourselfBlock')]`
+  669 |         : `//div[span[text()='${labelText}']]/ancestor::div[contains(@class, 'signYourselfBlock')]`;
+  670 |       const element = document.evaluate(xpath, document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;
+  671 |       return element ? element.id : null;
+  672 |     }, label);
+  673 |   }
+  674 | 
+  675 |   async getWidgetIdByType(type) {
+  676 |     return await this.page.evaluate((typeText) => {
+  677 |       const element = document.evaluate(
+  678 |         `//input[@type='${typeText}' and contains(@id, '${typeText}-')]/ancestor::div[contains(@class, 'signYourselfBlock')]`,
+  679 |         document,
+  680 |         null,
+  681 |         XPathResult.FIRST_ORDERED_NODE_TYPE,
+  682 |         null
+  683 |       ).singleNodeValue;
+  684 |       return element ? element.id : null;
+  685 |     }, type);
+  686 |   }
+  687 |  async fillCellWidgetsInModal(value) {
+  688 |   const page = this.page;
+  689 | 
+  690 |   await allure.step(`Fill cell widget with value '${value}'`, async () => {
+  691 |     // Fill input inside modal
+  692 |     await page.locator("//dialog[@id='selectSignerModal']//input[@placeholder='cells']").fill(value);
+  693 |   });
+  694 | }
+  695 | 
+  696 |   async ClickCopyOption() {
+  697 |   const page = this.page;
+  698 | 
+  699 |   // Click on the copy icon
+> 700 |   await page.locator('//i[contains(@class,"fa-copy") and contains(@class,"icon")]').click();
+      |                                                                                     ^ Error: locator.click: Test timeout of 90000ms exceeded.
+  701 | 
+  702 |   // Check if the "Copy widget to" modal is visible
+  703 |   const isVisible = await page
+  704 |     .locator('//h3[text()="Copy widget to"]')
+  705 |     .isVisible()
+  706 |     .catch(() => false);
+  707 | 
+  708 |   if (isVisible) {
+  709 |     console.log('"Copy widget to" is visible. Stopping the loop.');
+  710 |     return true;
+  711 |   }
+  712 | 
+  713 |   // Small delay between attempts (optional)
+  714 | }
+  715 |  async waitAndPlaceSignatureAndClickSave(fieldName, x, y) {
+  716 |   const page = this.page;
+  717 | 
+  718 |   // Wait for PDF document and signature field to load completely
+  719 |   await page.waitForLoadState("networkidle");
+  720 |   await page.waitForSelector('//div[@class="react-pdf__Document"]', { timeout: 90000 });
+  721 | 
+  722 |   await page.waitForLoadState("networkidle");
+  723 |   await page.getByRole('list', { name: 'Add widgets' })
+  724 |     .getByRole('button', { name: fieldName, exact: true })
+  725 |     .waitFor({ state: 'visible', timeout: 90000 });
+  726 | 
+  727 |   await page.waitForLoadState("networkidle");
+  728 | 
+  729 |   // Drag and drop the field onto the document
+  730 |   await this.dragAndDrop(fieldName, x, y);
+  731 | 
+  732 |   // Retry clicking Save button inside selectSignerModal
+  733 |   try {
+  734 |     const saveButton = page.locator(`//dialog[@id='selectSignerModal']//button[text()='Save']`);
+  735 | 
+  736 |     for (let i = 0; i < 5; i++) {
+  737 |       if (await saveButton.isVisible() && await saveButton.isEnabled()) {
+  738 |         await saveButton.click();
+  739 |         console.log("Save button clicked successfully!");
+  740 |         break;
+  741 |       } else {
+  742 |         console.log(`Attempt ${i + 1}: Save button not visible, retrying...`);
+  743 | 
+  744 |         // Repeat drag-and-drop to trigger Save button visibility
+  745 |         await this.dragAndDrop(fieldName, x, y);
+  746 | 
+  747 |         await page.waitForTimeout(1000); // small delay
+  748 |       }
+  749 | 
+  750 |       if (i === 4) {
+  751 |         console.log("Save button did not become visible after multiple attempts.");
+  752 |       }
+  753 |     }
+  754 | 
+  755 |   } catch (error) {
+  756 |     console.log("Error clicking Save button, continuing execution.", error);
+  757 |   }
+  758 | }
+  759 | }
+  760 | 
+  761 | module.exports = CommonSteps;
+```
