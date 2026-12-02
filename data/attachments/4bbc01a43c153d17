@@ -1,0 +1,654 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: MainAppPages/Login.spec.js >> Login Page Tests >> Positive Login Tests >> Verify that user profile menu is visible after login
+- Location: tests/MainAppPages/Login.spec.js:98:5
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: '' })
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Open navigation" [expanded] [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: 
+        - button [ref=e12] [cursor=pointer]:
+          - img "logo" [ref=e13]
+      - generic [ref=e14]:
+        - button "Billing" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: TEAM
+        - button "Open app drawer" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+        - button "Profile" [ref=e21] [cursor=pointer]:
+          - img "img" [ref=e22]
+        - button "Open profile menu" [ref=e23] [cursor=pointer]: Pravin Testing account
+        - generic [ref=e24]:
+          - button "Open profile menu" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: 
+          - text:        
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - generic [ref=e29]:
+        - button "Profile" [ref=e30] [cursor=pointer]:
+          - img "Profile" [ref=e31]
+        - generic [ref=e32]:
+          - button "Pravin Testing account" [ref=e33] [cursor=pointer]
+          - button "OpenSign pvt ltd" [ref=e34] [cursor=pointer]
+      - menubar "OpenSign Sidebar Navigation" [ref=e35]:
+        - list [ref=e36]:
+          - menuitem "Dashboard" [ref=e37]:
+            - generic [ref=e38]: 
+          - menuitem "Sign yourself" [ref=e41]:
+            - generic [ref=e42]: 
+          - menuitem "Request signatures" [ref=e45]:
+            - generic [ref=e46]: 
+          - button " Templates" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: 
+            - generic [ref=e52]:
+              - generic [ref=e53]: Templates
+              - generic [ref=e54]: 
+          - menuitem "OpenSign™ Drive" [ref=e55]:
+            - generic [ref=e56]: 
+          - button " Documents" [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]: 
+            - generic [ref=e62]:
+              - generic [ref=e63]: Documents
+              - generic [ref=e64]: 
+          - menuitem "Contactbook" [ref=e65]:
+            - generic [ref=e66]: 
+          - button " Settings" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: 
+            - generic [ref=e72]:
+              - generic [ref=e73]: Settings
+              - generic [ref=e74]: 
+      - generic [ref=e75]:
+        - link "OpenSign's Github" [ref=e76]:
+          - /url: https://github.com/opensignlabs/opensign
+          - generic [ref=e77]: 
+        - link "OpenSign's LinkedIn" [ref=e79]:
+          - /url: https://www.linkedin.com/company/opensign%E2%84%A2/
+          - generic [ref=e80]: 
+        - link "OpenSign's Twitter" [ref=e82]:
+          - /url: https://www.twitter.com/opensignlabs
+          - generic [ref=e83]: 
+        - link "OpenSign's Discord" [ref=e85]:
+          - /url: https://discord.com/invite/xe9TDuyAyj
+          - generic [ref=e86]: 
+    - main [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e91]:
+          - heading "Dashboard" [level=1] [ref=e92]
+          - generic [ref=e94]:
+            - button "Sign yourself" [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]:
+                - generic [ref=e97]: 
+                - generic [ref=e100]:
+                  - text: Sign yourself
+                  - generic [ref=e101]: Use this option to sign the document yourself without adding others
+            - button "Request signatures" [ref=e102] [cursor=pointer]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: 
+                - generic [ref=e107]:
+                  - text: Request signatures
+                  - generic [ref=e108]: Use this option to request signatures from others and yourself together.
+          - generic [ref=e109]:
+            - button "Need your signature" [ref=e112] [cursor=pointer]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: 
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Need your signature
+                  - generic [ref=e118]: "31"
+              - superscript [ref=e121]:
+                - generic [ref=e122]: "?"
+            - button "Out for signatures" [ref=e125] [cursor=pointer]:
+              - generic [ref=e126]:
+                - generic [ref=e127]: 
+                - generic [ref=e129]:
+                  - generic [ref=e130]: Out for signatures
+                  - generic [ref=e131]: "846"
+              - superscript [ref=e134]:
+                - generic [ref=e135]: "?"
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - generic [ref=e142]: Recent signature requests
+                - button "Search" [ref=e144] [cursor=pointer]:
+                  - generic [ref=e145]: 
+              - region "Documents" [ref=e146]:
+                - table [ref=e147]:
+                  - rowgroup [ref=e148]:
+                    - row [ref=e149]:
+                      - columnheader "Title" [ref=e150]
+                      - columnheader "File" [ref=e151]
+                      - columnheader "Owner" [ref=e152]
+                      - columnheader "Signers" [ref=e153]
+                      - columnheader "Action"
+                  - rowgroup [ref=e154]:
+                    - row [ref=e155]:
+                      - cell "Sample-joining-letter Expires 12-Dec-2026" [ref=e156]:
+                        - generic "Sample-joining-letter" [ref=e157]
+                        - generic [ref=e158]: Expires 12-Dec-2026
+                      - cell [ref=e159]:
+                        - button "Download" [ref=e160] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e161]
+                      - cell [ref=e162]:
+                        - button "View" [ref=e163] [cursor=pointer]
+                      - cell [ref=e164]:
+                        - button "SIGN" [ref=e166] [cursor=pointer]:
+                          - generic [ref=e167]: 
+                          - generic [ref=e168]: sign
+                    - row [ref=e169]:
+                      - cell "Sample-joining-letter Expires 12-Dec-2026" [ref=e170]:
+                        - generic "Sample-joining-letter" [ref=e171]
+                        - generic [ref=e172]: Expires 12-Dec-2026
+                      - cell [ref=e173]:
+                        - button "Download" [ref=e174] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e175]
+                      - cell [ref=e176]:
+                        - button "View" [ref=e177] [cursor=pointer]
+                      - cell [ref=e178]:
+                        - button "SIGN" [ref=e180] [cursor=pointer]:
+                          - generic [ref=e181]: 
+                          - generic [ref=e182]: sign
+                    - row [ref=e183]:
+                      - cell "Sample-joining-letter Expires 12-Dec-2026" [ref=e184]:
+                        - generic "Sample-joining-letter" [ref=e185]
+                        - generic [ref=e186]: Expires 12-Dec-2026
+                      - cell [ref=e187]:
+                        - button "Download" [ref=e188] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e189]
+                      - cell [ref=e190]:
+                        - button "View" [ref=e191] [cursor=pointer]
+                      - cell [ref=e192]:
+                        - button "SIGN" [ref=e194] [cursor=pointer]:
+                          - generic [ref=e195]: 
+                          - generic [ref=e196]: sign
+                    - row [ref=e197]:
+                      - cell "Sample-joining-letter Expires 12-Dec-2026" [ref=e198]:
+                        - generic "Sample-joining-letter" [ref=e199]
+                        - generic [ref=e200]: Expires 12-Dec-2026
+                      - cell [ref=e201]:
+                        - button "Download" [ref=e202] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e203]
+                      - cell [ref=e204]:
+                        - button "View" [ref=e205] [cursor=pointer]
+                      - cell [ref=e206]:
+                        - button "SIGN" [ref=e208] [cursor=pointer]:
+                          - generic [ref=e209]: 
+                          - generic [ref=e210]: sign
+                    - row [ref=e211]:
+                      - cell "Sample-joining-letter Expires 12-Dec-2026" [ref=e212]:
+                        - generic "Sample-joining-letter" [ref=e213]
+                        - generic [ref=e214]: Expires 12-Dec-2026
+                      - cell [ref=e215]:
+                        - button "Download" [ref=e216] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e217]
+                      - cell [ref=e218]:
+                        - button "View" [ref=e219] [cursor=pointer]
+                      - cell [ref=e220]:
+                        - button "SIGN" [ref=e222] [cursor=pointer]:
+                          - generic [ref=e223]: 
+                          - generic [ref=e224]: sign
+              - generic [ref=e225]:
+                - button "Prev" [ref=e226] [cursor=pointer]
+                - button "1" [ref=e227] [cursor=pointer]
+                - button "2" [ref=e228] [cursor=pointer]
+                - button "3" [ref=e229] [cursor=pointer]
+                - button "4" [ref=e230] [cursor=pointer]
+                - button "5" [ref=e231] [cursor=pointer]
+                - button "6" [ref=e232] [cursor=pointer]
+                - button "7" [ref=e233] [cursor=pointer]
+                - button "Next" [ref=e234] [cursor=pointer]
+            - generic [ref=e239]:
+              - generic [ref=e240]:
+                - generic [ref=e241]: Recently sent for signatures
+                - button "Search" [ref=e243] [cursor=pointer]:
+                  - generic [ref=e244]: 
+              - region "Documents" [ref=e245]:
+                - table [ref=e246]:
+                  - rowgroup [ref=e247]:
+                    - row [ref=e248]:
+                      - columnheader "Title" [ref=e249]
+                      - columnheader "File" [ref=e250]
+                      - columnheader "Owner" [ref=e251]
+                      - columnheader "Signers" [ref=e252]
+                      - columnheader "Action"
+                  - rowgroup [ref=e253]:
+                    - row [ref=e254]:
+                      - cell "Text Input Widget Test Expires 08-Dec-2026" [ref=e255]:
+                        - generic "Text Input Widget Test" [ref=e256]
+                        - generic [ref=e257]: Expires 08-Dec-2026
+                      - cell [ref=e258]:
+                        - button "Download" [ref=e259] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e260]
+                      - cell [ref=e261]:
+                        - button "View" [ref=e262] [cursor=pointer]
+                      - cell [ref=e263]:
+                        - generic [ref=e264]:
+                          - button "Share" [ref=e265] [cursor=pointer]:
+                            - generic [ref=e266]: 
+                          - button "View" [ref=e267] [cursor=pointer]:
+                            - generic [ref=e268]: 
+                          - button "Option" [ref=e269] [cursor=pointer]:
+                            - generic [ref=e270]: 
+                    - row [ref=e271]:
+                      - cell "Text Input Widget Test Expires 08-Dec-2026" [ref=e272]:
+                        - generic "Text Input Widget Test" [ref=e273]
+                        - generic [ref=e274]: Expires 08-Dec-2026
+                      - cell [ref=e275]:
+                        - button "Download" [ref=e276] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e277]
+                      - cell [ref=e278]:
+                        - button "View" [ref=e279] [cursor=pointer]
+                      - cell [ref=e280]:
+                        - generic [ref=e281]:
+                          - button "Share" [ref=e282] [cursor=pointer]:
+                            - generic [ref=e283]: 
+                          - button "View" [ref=e284] [cursor=pointer]:
+                            - generic [ref=e285]: 
+                          - button "Option" [ref=e286] [cursor=pointer]:
+                            - generic [ref=e287]: 
+                    - row [ref=e288]:
+                      - cell "Sample document Self sign Expires 13-Dec-2026" [ref=e289]:
+                        - generic "Sample document Self sign" [ref=e290]
+                        - generic [ref=e291]: Expires 13-Dec-2026
+                      - cell [ref=e292]:
+                        - button "Download" [ref=e293] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e294]
+                      - cell [ref=e295]:
+                        - button "View" [ref=e296] [cursor=pointer]
+                      - cell [ref=e297]:
+                        - generic [ref=e298]:
+                          - button "Share" [ref=e299] [cursor=pointer]:
+                            - generic [ref=e300]: 
+                          - button "View" [ref=e301] [cursor=pointer]:
+                            - generic [ref=e302]: 
+                          - button "Option" [ref=e303] [cursor=pointer]:
+                            - generic [ref=e304]: 
+                    - row [ref=e305]:
+                      - cell "Sample document Self sign Expires 13-Dec-2026" [ref=e306]:
+                        - generic "Sample document Self sign" [ref=e307]
+                        - generic [ref=e308]: Expires 13-Dec-2026
+                      - cell [ref=e309]:
+                        - button "Download" [ref=e310] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e311]
+                      - cell [ref=e312]:
+                        - button "View" [ref=e313] [cursor=pointer]
+                      - cell [ref=e314]:
+                        - generic [ref=e315]:
+                          - button "Share" [ref=e316] [cursor=pointer]:
+                            - generic [ref=e317]: 
+                          - button "View" [ref=e318] [cursor=pointer]:
+                            - generic [ref=e319]: 
+                          - button "Option" [ref=e320] [cursor=pointer]:
+                            - generic [ref=e321]: 
+                    - row [ref=e322]:
+                      - cell "Sample document Self sign Expires 13-Dec-2026" [ref=e323]:
+                        - generic "Sample document Self sign" [ref=e324]
+                        - generic [ref=e325]: Expires 13-Dec-2026
+                      - cell [ref=e326]:
+                        - button "Download" [ref=e327] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e328]
+                      - cell [ref=e329]:
+                        - button "View" [ref=e330] [cursor=pointer]
+                      - cell [ref=e331]:
+                        - generic [ref=e332]:
+                          - button "Share" [ref=e333] [cursor=pointer]:
+                            - generic [ref=e334]: 
+                          - button "View" [ref=e335] [cursor=pointer]:
+                            - generic [ref=e336]: 
+                          - button "Option" [ref=e337] [cursor=pointer]:
+                            - generic [ref=e338]: 
+              - generic [ref=e339]:
+                - button "Prev" [ref=e340] [cursor=pointer]
+                - button "1" [ref=e341] [cursor=pointer]
+                - button "2" [ref=e342] [cursor=pointer]
+                - button "3" [ref=e343] [cursor=pointer]
+                - button "4" [ref=e344] [cursor=pointer]
+                - button "Next" [ref=e345] [cursor=pointer]
+            - generic [ref=e350]:
+              - generic [ref=e351]:
+                - generic [ref=e352]: Drafts
+                - searchbox "Search documents…" [ref=e355]
+              - region "Documents" [ref=e356]:
+                - table [ref=e357]:
+                  - rowgroup [ref=e358]:
+                    - row [ref=e359]:
+                      - columnheader "Title" [ref=e360]
+                      - columnheader "Note" [ref=e361]
+                      - columnheader "Folder" [ref=e362]
+                      - columnheader "File" [ref=e363]
+                      - columnheader "Owner" [ref=e364]
+                      - columnheader "Signers" [ref=e365]
+                      - columnheader "Action"
+                  - rowgroup [ref=e366]:
+                    - row [ref=e367]:
+                      - cell "QES draft 1795874087662 Expires 13-Dec-2026" [ref=e368]:
+                        - generic "QES draft 1795874087662" [ref=e369]
+                        - generic [ref=e370]: Expires 13-Dec-2026
+                      - cell [ref=e371]:
+                        - button "Self sign sample Note" [ref=e372] [cursor=pointer]
+                      - cell "OpenSign™ Drive" [ref=e373]
+                      - cell [ref=e374]:
+                        - button "Download" [ref=e375] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e376]
+                      - cell [ref=e377]:
+                        - button "View" [ref=e378] [cursor=pointer]
+                      - cell [ref=e379]:
+                        - generic [ref=e380]:
+                          - button "Edit" [ref=e381] [cursor=pointer]:
+                            - generic [ref=e382]: 
+                          - button "Delete" [ref=e383] [cursor=pointer]:
+                            - generic [ref=e384]: 
+                    - row [ref=e385]:
+                      - cell "QES draft 1795874086279 Expires 13-Dec-2026" [ref=e386]:
+                        - generic "QES draft 1795874086279" [ref=e387]
+                        - generic [ref=e388]: Expires 13-Dec-2026
+                      - cell [ref=e389]:
+                        - button "Self sign sample Note" [ref=e390] [cursor=pointer]
+                      - cell "OpenSign™ Drive" [ref=e391]
+                      - cell [ref=e392]:
+                        - button "Download" [ref=e393] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e394]
+                      - cell [ref=e395]:
+                        - button "View" [ref=e396] [cursor=pointer]
+                      - cell [ref=e397]:
+                        - generic [ref=e398]:
+                          - button "Edit" [ref=e399] [cursor=pointer]:
+                            - generic [ref=e400]: 
+                          - button "Delete" [ref=e401] [cursor=pointer]:
+                            - generic [ref=e402]: 
+                    - row [ref=e403]:
+                      - cell "QES draft 1795874084856 Expires 13-Dec-2026" [ref=e404]:
+                        - generic "QES draft 1795874084856" [ref=e405]
+                        - generic [ref=e406]: Expires 13-Dec-2026
+                      - cell [ref=e407]:
+                        - button "Self sign sample Note" [ref=e408] [cursor=pointer]
+                      - cell "OpenSign™ Drive" [ref=e409]
+                      - cell [ref=e410]:
+                        - button "Download" [ref=e411] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e412]
+                      - cell [ref=e413]:
+                        - button "View" [ref=e414] [cursor=pointer]
+                      - cell [ref=e415]:
+                        - generic [ref=e416]:
+                          - button "Edit" [ref=e417] [cursor=pointer]:
+                            - generic [ref=e418]: 
+                          - button "Delete" [ref=e419] [cursor=pointer]:
+                            - generic [ref=e420]: 
+                    - row [ref=e421]:
+                      - cell "Sample document Self sign Expires 13-Dec-2026" [ref=e422]:
+                        - generic "Sample document Self sign" [ref=e423]
+                        - generic [ref=e424]: Expires 13-Dec-2026
+                      - cell [ref=e425]:
+                        - button "Self sign sample Note" [ref=e426] [cursor=pointer]
+                      - cell "OpenSign™ Drive" [ref=e427]
+                      - cell [ref=e428]:
+                        - button "Download" [ref=e429] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e430]
+                      - cell [ref=e431]:
+                        - button "View" [ref=e432] [cursor=pointer]
+                      - cell [ref=e433]:
+                        - generic [ref=e434]:
+                          - button "Edit" [ref=e435] [cursor=pointer]:
+                            - generic [ref=e436]: 
+                          - button "Delete" [ref=e437] [cursor=pointer]:
+                            - generic [ref=e438]: 
+                    - row [ref=e439]:
+                      - cell "Sample document Self sign Expires 13-Dec-2026" [ref=e440]:
+                        - generic "Sample document Self sign" [ref=e441]
+                        - generic [ref=e442]: Expires 13-Dec-2026
+                      - cell [ref=e443]:
+                        - button "Self sign sample Note" [ref=e444] [cursor=pointer]
+                      - cell "OpenSign™ Drive" [ref=e445]
+                      - cell [ref=e446]:
+                        - button "Download" [ref=e447] [cursor=pointer]
+                      - cell "Pravin Testing account" [ref=e448]
+                      - cell [ref=e449]:
+                        - button "View" [ref=e450] [cursor=pointer]
+                      - cell [ref=e451]:
+                        - generic [ref=e452]:
+                          - button "Edit" [ref=e453] [cursor=pointer]:
+                            - generic [ref=e454]: 
+                          - button "Delete" [ref=e455] [cursor=pointer]:
+                            - generic [ref=e456]: 
+              - generic [ref=e457]:
+                - button "Prev" [ref=e458] [cursor=pointer]
+                - button "1" [ref=e459] [cursor=pointer]
+                - button "2" [ref=e460] [cursor=pointer]
+                - button "3" [ref=e461] [cursor=pointer]
+                - button "4" [ref=e462] [cursor=pointer]
+                - button "Next" [ref=e463] [cursor=pointer]
+        - generic [ref=e464]:
+          - complementary [ref=e466]:
+            - paragraph [ref=e467]:
+              - text: All rights reserved © 2026
+              - 'link "OpenSign™ ( version: v3.3.0)" [ref=e468] [cursor=pointer]':
+                - /url: https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.0
+          - text: 
+```
+
+# Test source
+
+```ts
+  7   | 
+  8   | const BASEURL = process.env.BASEURL;
+  9   | 
+  10  | if (!BASEURL) {
+  11  |   throw new Error('BASEURL is not defined in the .env file');
+  12  | }
+  13  | 
+  14  | test.describe('Login Page Tests', () => {
+  15  |   let loginPage;
+  16  | 
+  17  |   test.beforeEach(async ({ page, browserName, browser }) => {
+  18  |     loginPage = new LoginPage(page);
+  19  |     const browserVersion = await browser.version();
+  20  |     const osPlatform = process.platform;
+  21  |     allure.label("Browser Name", browserName);
+  22  |     console.log("browser name: " + browserName);
+  23  |     allure.label("Browser Version", browserVersion);
+  24  |     console.log("Browser version: " + browserVersion);
+  25  |     allure.label("OS", osPlatform);
+  26  |     console.log("Browser Platform: " + osPlatform);
+  27  |   });
+  28  | 
+  29  |   // ==================== POSITIVE TEST CASES ====================
+  30  |   test.describe('Positive Login Tests', () => {
+  31  |     test('Verify that user can login with valid credentials Teams plan user', async ({ page }) => {
+  32  |       allure.description('Verify successful login with Teams plan user credentials');
+  33  |       await loginPage.navigateToLogin(BASEURL);
+  34  |       await loginPage.verifyLoginPageLoaded();
+  35  |       
+  36  |       await loginPage.fillEmail(loginCredentials.email);
+  37  |       await loginPage.fillPassword(loginCredentials.password);
+  38  |       await loginPage.clickLogin();
+  39  |       
+  40  |       await page.waitForLoadState('networkidle', { timeout: 120000 });
+  41  |       
+  42  |       // Verify dashboard is loaded
+  43  |       const maxRetries = 5;
+  44  |       let retries = 0;
+  45  |       let pageTitle = await loginPage.getPageTitle();
+  46  |       while (!pageTitle.includes('Dashboard') && retries < maxRetries) {
+  47  |         console.log('Page title after login attempt: ' + pageTitle);
+  48  |         await page.waitForTimeout(3000);
+  49  |          pageTitle = await loginPage.getPageTitle();
+  50  |         retries++;
+  51  |       }   
+  52  |         console.log('Final page title after login attempts: ' + pageTitle);     
+  53  |     });
+  54  | 
+  55  |     test('Verify that user can login with valid Pro plan credentials', async ({ page }) => {
+  56  |       allure.description('Verify successful login with Pro plan user credentials');
+  57  |       await loginPage.navigateToLogin(BASEURL);
+  58  |       await loginPage.verifyLoginPageLoaded();
+  59  |       
+  60  |       await loginPage.fillEmail(loginCredentials.ProplanUsername);
+  61  |       await loginPage.fillPassword(loginCredentials.ProPlanpassword);
+  62  |       await loginPage.clickLogin();
+  63  |       
+  64  |       await page.waitForLoadState('networkidle', { timeout: 120000 });
+  65  |       
+  66  |       // Verify dashboard is loaded
+  67  |       const maxRetries = 5;
+  68  |       let retries = 0;
+  69  |       let pageTitle = await loginPage.getPageTitle();
+  70  |       while (!pageTitle.includes('Dashboard') && retries < maxRetries) {
+  71  |         console.log('Page title after login attempt: ' + pageTitle);
+  72  |         await page.waitForTimeout(3000);
+  73  |          pageTitle = await loginPage.getPageTitle();
+  74  |         retries++;
+  75  |       }   
+  76  |         console.log('Final page title after login attempts: ' + pageTitle);  
+  77  |       
+  78  |     });
+  79  | 
+  80  |     test('Verify that login page displays correct page title', async ({ page }) => {
+  81  |       allure.description('Verify login page has correct page title on initial load');
+  82  |       await loginPage.navigateToLogin(BASEURL);
+  83  |       
+  84  |       const pageTitle = await loginPage.getPageTitle();
+  85  |       expect(pageTitle).toBeTruthy();
+  86  |       console.log('Page title on login page: ' + pageTitle);
+  87  |     });
+  88  | 
+  89  |     test('Verify that form submission works with Enter key on password field', async ({ page }) => {
+  90  |       allure.description('Verify login form submission using Enter key on password field');
+  91  |       await loginPage.navigateToLogin(BASEURL);
+  92  |       await loginPage.verifyLoginPageLoaded();
+  93  |       
+  94  |       await loginPage.submitLoginWithEnterKey(loginCredentials.email, loginCredentials.password);
+  95  |       await expect(page).toHaveTitle('Dashboard - OpenSign™', { timeout: 60000 });
+  96  |     });
+  97  | 
+  98  |     test('Verify that user profile menu is visible after login', async ({ page }) => {
+  99  |       allure.description('Verify user profile menu/info is displayed after successful login');
+  100 |       const commonSteps = new CommonSteps(page);
+  101 |       await commonSteps.navigateToBaseUrl();
+  102 |       await commonSteps.login();
+  103 |       
+  104 |       await page.waitForLoadState('networkidle', { timeout: 120000 });
+  105 |       
+  106 |       // Check for profile menu button or user info
+> 107 |         await page.getByRole('button', { name: '' }).click();
+      |                                                       ^ Error: locator.click: Test timeout of 90000ms exceeded.
+  108 |   await page.getByText('Profile').click();
+  109 |   await expect(page.getByRole('list')).toContainText('pravin+testaccount@nxglabs.in');
+  110 | 
+  111 |     });
+  112 | 
+  113 |     test('Verify that user is redirected to dashboard after successful login', async ({ page }) => {
+  114 |       allure.description('Verify user is redirected to dashboard URL after login');
+  115 |       await loginPage.navigateToLogin(BASEURL);
+  116 |       await loginPage.submitLoginForm(loginCredentials.email, loginCredentials.password);
+  117 |       
+  118 |       await page.waitForLoadState('networkidle', { timeout: 120000 });
+  119 |       
+  120 |       const url = page.url();
+  121 |       console.log('URL after login: ' + url);
+  122 |       expect(url).toContain(BASEURL.replace(/\/$/, ''));
+  123 |     });
+  124 |   });
+  125 | 
+  126 |   // ==================== NEGATIVE TEST CASES ====================
+  127 |   test.describe('Negative Login Tests', () => {
+  128 |     test('Verify that login fails with invalid email address', async ({ page }) => {
+  129 |       allure.description('Verify login fails with invalid email format');
+  130 |       await loginPage.navigateToLogin(BASEURL);
+  131 |       await loginPage.verifyLoginPageLoaded();
+  132 |       
+  133 |       await loginPage.fillEmail('invalidemail@fakeemail.com');
+  134 |       await loginPage.fillPassword('SomePassword123');
+  135 |       await loginPage.clickLogin();
+  136 |       
+  137 |       await page.waitForLoadState('networkidle', { timeout: 60000 });
+  138 |       
+  139 |       // Verify user is still on login page (not logged in)
+  140 |       const loginButton = await loginPage.isLoginButtonVisible();
+  141 |       expect(loginButton).toBe(true);
+  142 |     });
+  143 | 
+  144 |     test('Verify that login fails with invalid password', async ({ page }) => {
+  145 |       allure.description('Verify login fails with invalid password for valid email');
+  146 |       await loginPage.navigateToLogin(BASEURL);
+  147 |       await loginPage.verifyLoginPageLoaded();
+  148 |       
+  149 |       await loginPage.fillEmail(loginCredentials.email);
+  150 |       await loginPage.fillPassword('WrongPassword123!@#');
+  151 |       await loginPage.clickLogin();
+  152 |       
+  153 |       await page.waitForLoadState('networkidle', { timeout: 60000 });
+  154 |       
+  155 |       // Verify user is still on login page
+  156 |       const loginButton = await loginPage.isLoginButtonVisible();
+  157 |       expect(loginButton).toBe(true);
+  158 |     });
+  159 | 
+  160 | 
+  161 |     test('Verify that login is not allowed with both email and password empty', async ({ page }) => {
+  162 |       allure.description('Verify login with both fields empty is prevented');
+  163 |       await loginPage.navigateToLogin(BASEURL);
+  164 |       await loginPage.verifyLoginPageLoaded();
+  165 |       
+  166 |       // Try to submit without filling fields
+  167 |       await loginPage.clickLogin();
+  168 |       
+  169 |       // Verify user is still on login page
+  170 |       const emailField = await loginPage.isEmailFieldVisible();
+  171 |       expect(emailField).toBe(true);
+  172 |     });
+  173 | 
+  174 |     test('Verify that user cannot login with email only (no password)', async ({ page }) => {
+  175 |       allure.description('Verify login attempt with email only is prevented');
+  176 |       await loginPage.navigateToLogin(BASEURL);
+  177 |       await loginPage.verifyLoginPageLoaded();
+  178 |       
+  179 |       await loginPage.fillEmail(loginCredentials.email);
+  180 |       await loginPage.clickLogin();
+  181 |       
+  182 |       // Verify still on login page
+  183 |       const loginButton = await loginPage.isLoginButtonVisible();
+  184 |       expect(loginButton).toBe(true);
+  185 |     });
+  186 | 
+  187 |     test('Verify that user cannot login with password only (no email)', async ({ page }) => {
+  188 |       allure.description('Verify login attempt with password only is prevented');
+  189 |       await loginPage.navigateToLogin(BASEURL);
+  190 |       await loginPage.verifyLoginPageLoaded();
+  191 |       
+  192 |       await loginPage.fillPassword(loginCredentials.password);
+  193 |       await loginPage.clickLogin();
+  194 |       
+  195 |       // Verify still on login page
+  196 |       const loginButton = await loginPage.isLoginButtonVisible();
+  197 |       expect(loginButton).toBe(true);
+  198 |     });
+  199 |   });
+  200 | 
+  201 |   // ==================== UI/VALIDATION TEST CASES ====================
+  202 |   test.describe('Login Page UI and Validation Tests', () => {
+  203 |     test('Verify that email and password fields have proper labels', async ({ page }) => {
+  204 |       allure.description('Verify email and password input fields have labels');
+  205 |       await loginPage.navigateToLogin(BASEURL);
+  206 |       const emailLabel = page.locator('label:has-text("Email"), label:has-text("email")').first();
+  207 |       const passwordLabel = page.locator('label:has-text("Password"), label:has-text("password")').first();
+```
