@@ -92,20 +92,7 @@ test.describe('Login Page Tests', () => {
       await loginPage.verifyLoginPageLoaded();
       
       await loginPage.submitLoginWithEnterKey(loginCredentials.email, loginCredentials.password);
-   
-      await page.waitForLoadState('networkidle', { timeout: 120000 });
-      
-      // Verify dashboard is loaded
-      const maxRetries = 5;
-      let retries = 0;
-      let pageTitle = await loginPage.getPageTitle();
-      while (!pageTitle.includes('Dashboard') && retries < maxRetries) {
-        console.log('Page title after login attempt: ' + pageTitle);
-        await page.waitForTimeout(3000);
-         pageTitle = await loginPage.getPageTitle();
-        retries++;
-      }   
-        console.log('Final page title after login attempts: ' + pageTitle);  
+      await expect(page).toHaveTitle('Dashboard - OpenSign™', { timeout: 60000 });
     });
 
     test('Verify that user profile menu is visible after login', async ({ page }) => {
