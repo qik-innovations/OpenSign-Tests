@@ -104,9 +104,9 @@ test.describe('Login Page Tests', () => {
       await page.waitForLoadState('networkidle', { timeout: 120000 });
       
       // Check for profile menu button or user info
-        await page.getByRole('button', { name: '' }).click();
+      await page.getByRole('button', { name: 'Open profile menu' }).nth(1).click();
   await page.getByText('Profile').click();
-  await expect(page.getByRole('list')).toContainText('pravin+testaccount@nxglabs.in');
+  await expect(page.locator('#renderList')).toContainText('pravin+testaccount@nxglabs.in');
 
     });
 
