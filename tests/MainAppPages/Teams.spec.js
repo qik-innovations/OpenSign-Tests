@@ -68,6 +68,7 @@ test('Verify that a Teams plan user can add a team and add the user under the ne
     await toggle.check();
   }
 
+await page.locator('//button//span[text()="Settings"]').first().click();
   await commonSteps.openSettingsMenuItem('Users');
   await page.waitForSelector('#renderList i');
 

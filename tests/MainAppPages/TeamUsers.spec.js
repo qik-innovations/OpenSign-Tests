@@ -33,9 +33,9 @@ test('Verify admin user can add a team user if user has a Teams plan', async ({ 
   }
 
   const email = `pravin+${Math.random()}@nxglabs.in`;
-  await page.locator('input[name="name"]').waitFor({ timeout: 180000 });
-  await page.locator('input[name="name"]').fill('Karl Vanderson');
-  await page.locator('input[name="email"]').fill(email);
+  await page.locator('//input[@placeholder="Enter name"]').waitFor({ timeout: 180000 });
+  await page.locator('//input[@placeholder="Enter name"]').fill('Karl Vanderson');
+  await page.locator('//input[@placeholder="Enter email"]').fill(email);
 
   const randomPass = await page.locator("//div[@class='break-all']").textContent();
   console.log(`Generated password: ${randomPass}`);
@@ -48,7 +48,7 @@ test('Verify admin user can add a team user if user has a Teams plan', async ({ 
   await expect(page.getByRole('cell', { name: email })).toBeVisible();
 
   // Step 7: Logout from admin account
-  await page.locator("//div[@id='profile-menu']//div[contains(@class,'op-btn-ghost')]").click();
+await page.getByRole('button', { name: 'Open profile menu' }).nth(1).click();
   await page.getByText('Log Out').click();
 
   await page.waitForSelector('input[name="email"]');
