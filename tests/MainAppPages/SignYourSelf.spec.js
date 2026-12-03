@@ -410,7 +410,7 @@ const fileChooser = await fileChooserPromise;
 await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
 await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
 await page.getByRole('button', { name: 'Next' }).click();
-await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 400);
 // Loop until the copy widget modal becomes visible
 while (true) {
   // Click on the signature widget
@@ -465,7 +465,7 @@ const fileChooser = await fileChooserPromise;
 await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
 await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
 await page.getByRole('button', { name: 'Next' }).click();
-await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 400);
 // Loop until the copy widget modal becomes visible
 while (true) {
   // Click on the signature widget
@@ -512,7 +512,7 @@ const fileChooser = await fileChooserPromise;
 await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
 await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
 await page.getByRole('button', { name: 'Next' }).click();
-await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 400);
   while (true) {
     await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="signature"]').click();
        // Close the signer modal if it's open
@@ -554,7 +554,7 @@ const fileChooser = await fileChooserPromise;
 await fileChooser.setFiles(path.join(__dirname, '../TestData/Samplepdfs/Sample_Test_doc_line.pdf'));
 await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled({ timeout: 90000 }); // Wait up to 90s
 await page.getByRole('button', { name: 'Next' }).click();
-await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 200);
+await commonSteps.waitAndPlaceSignatureAndClickSave('signature', 600, 400);
 while (true) {
   await page.locator('//div[@class="flex items-stretch justify-center"]//img[@alt="signature"]').click();
      // Close the signer modal if it's open
